@@ -60,12 +60,10 @@ This is a practice project for learning. It is not intended for commercial use.
 
 ## 9. AI Assistance Disclosure
 
-I used ChatGPT (GPT-6) on 7 December 2026 to help plan the project and prepare a first draft of this README and the R Markdown documentation. Prompts used included:
+I used ChatGPT to help plan the project and prepare a first draft of this README and the R Markdown documentation. Prompts used included:
 
-- "Explain this BDA400 Assignment 1 in easy language and tell me what files are required."
-- "Suggest a very simple beginner R project using synthetic data."
+- "Suggest a very simple R project using synthetic data."
 - "Help prepare a basic README and an R Markdown file that documents one simple R script."
-- "Make the writing simple and explain what I need to do after downloading the files."
 
 The final project uses made-up sales data and a short R example.
 
