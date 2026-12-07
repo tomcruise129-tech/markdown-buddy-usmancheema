@@ -1,0 +1,48 @@
+---
+title: "Simple Sales Data Analysis"
+author: "Usman Cheema"
+output: html_document
+---
+
+# 1. Purpose
+
+This document explains a small R script about shop sales. The example uses made-up data. It is only for practice. All prices are in Canadian dollars (CAD).
+
+# 2. What the Script Does
+
+The script makes a small table with three products. It works out the sales amount for each product and then adds the amounts to get one total.
+
+# 3. Inputs
+
+The example has three pieces of information for each product:
+
+- Product name
+- Number of items sold
+- Price of one item in Canadian dollars (CAD)
+
+# 4. R Code
+
+The code below creates the example data and works out the sales amounts.
+
+```{r}
+sales <- data.frame(
+  product = c("Tea", "Coffee", "Sandwich"),
+  quantity = c(3, 4, 2),
+  price_cad = c(2, 3, 4)
+)
+
+sales$total_cad <- sales$quantity * sales$price_cad
+print(sales)
+```
+
+# 5. Total Sales
+
+The following code adds the sales amounts.
+
+```{r}
+sum(sales$total_cad)
+```
+
+# 6. Outputs
+
+The script displays a table with the total sales amount for each product. The total sales amount for these three example products is CAD $26.
