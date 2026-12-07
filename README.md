@@ -68,3 +68,6 @@ I used ChatGPT (GPT-6) on 7 December 2026 to help plan the project and prepare a
 - "Make the writing simple and explain what I need to do after downloading the files."
 
 The final project uses made-up sales data and a short R example.
+
+GitHub Repository:
+https://github.com/tomcruise129-tech/markdown-buddy-usmancheema
